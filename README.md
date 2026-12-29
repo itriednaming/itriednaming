@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="itriednaming: Creating things, naming them later. Beside it, a name badge with three crossed-out names." src="assets/banner-light.svg">
+    <img alt="itriednaming: Creating things, naming them later. Three crossed-out names above the title, and the yellow mascot with its scribbled name badge." src="assets/banner-light.svg">
   </picture>
 </p>
 
